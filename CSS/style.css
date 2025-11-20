@@ -1,0 +1,45 @@
+
+/* Conteneur principal */
+/* Centrer le contenu */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+/* Conteneur principal */
+.container {
+  text-align: center;
+}
+
+/* Boîte de couleur */
+#color-box {
+  width: 400px;
+  height: 200px;
+  background-color: #3498db; /* Couleur par défaut */
+  margin: 20px auto;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+/* Bouton stylisé */
+#change-color-btn {
+  padding: 10px 20px;
+  background-color: #2ecc71;
+  border: none;
+  color: white;
+  font-size: 16px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#change-color-btn:hover {
+  background-color: #27ae60;
+}
+
+
